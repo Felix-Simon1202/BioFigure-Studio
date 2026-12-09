@@ -6,7 +6,7 @@ BioFigure Studio 是一个本机优先的论文图片整合工作台，将数据
 
 [AI 主页](#从-ai-主页开始) · [本地主页](#在本地主页直接工作) · [图版工作流](#从原始材料到统一图版) · [开始使用](#开始使用) · [开发方向](#开发方向)
 
-> **2026年11月13日源码更新。** 本文介绍当前源码，包括双主页导航、25 套科研配色、28 个细胞生物学组件，以及下述三项图版工作流新增能力。这些更新**不包含在此前准备的 v0.4.3 Windows 安装包中**。**v0.4.4 Windows x64 候选安装包**已另行构建并通过相关检查，见[包体验证](docs/RELEASE_VALIDATION_0.4.4.md)。附件已为新版 Release 准备，原有标签和安装包保留。详见[源码交付与验证](docs/FIGURE_WORKFLOW_DELIVERY.md)及 [v0.4.3 包体验证](docs/RELEASE_VALIDATION_0.4.3.md)。
+> **2026年11月13日源码更新。** 本文介绍当前源码，包括双主页导航、25 套科研配色、28 个细胞生物学组件，以及下述三项图版工作流新增能力。这些更新**不包含在此前准备的 v0.4.3 Windows 安装包中**。[v0.4.4 Windows x64 公开预览版](https://github.com/Felix-Simon1202/BioFigure-Studio/releases/tag/v0.4.4)已在 GitHub Releases 发布。本版已完成的检查见[包体验证](docs/RELEASE_VALIDATION_0.4.4.md)。详见[源码交付与验证](docs/FIGURE_WORKFLOW_DELIVERY.md)及 [v0.4.3 包体验证](docs/RELEASE_VALIDATION_0.4.3.md)。
 
 ## 两种入口，同一套图版工作流
 
@@ -84,7 +84,7 @@ Biodot 生成受约束的结构化操作，不执行模型生成代码。本机�
 
 ## 开始使用
 
-- **使用已有 Windows 安装包：** 从 [Releases](https://github.com/Felix-Simon1202/BioFigure-Studio/releases) 获取对应版本与校验文件，按该版本说明使用；当前新增能力需 v0.4.4；候选附件另行交付，下载前请确认对应 Release 是否已发布。
+- **在 Windows x64 上安装：** 前往 [v0.4.4 公开预览版](https://github.com/Felix-Simon1202/BioFigure-Studio/releases/tag/v0.4.4)下载安装包，并用同一发布页的 `SHA256SUMS.txt` 校验。安装包尚未签名。
 - **体验当前源码：** 按[本地开发与 Windows 构建说明](docs/WINDOWS_BUILD.md)准备环境，依赖锁文件和可选运行时配置以文档为准。打开主页不会自动下载模型或运行时。
 - **选择语言：** 新用户默认英文，打开 **Settings → Language** 可选择 English / 简体中文。偏好只存在本机，切换不翻译或替换用户数据、科学标签及已保存项目值。
 - **保留可编辑工作：** 关闭前保存对应本地项目。主页切换保留编辑会话，不等于已自动保存文件。
